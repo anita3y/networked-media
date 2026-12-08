@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  padding: 60px 120px;
+  background-color: white;
+  color: black;
+  font-family: "Courier Prime", monospace;
+  font-size: 22px;
+  /* anything past the right edge gets cut off, so "leave" slides off the page */
+  /* CSS Positioning notes, "Breaking the Normal Flow" (overflow) */
+  overflow-x: hidden;
+}
+
+/* <pre> uses its own font by default, so set it to the typewriter font too */
+pre {
+  font-family: "Courier Prime", monospace;
+}
+
+/* space the words in a row of choices apart */
+/* 9/10 Intro to CSS, "Margin" */
+.choices span, .choices a {
+  margin-right: 80px;
+}
+
+/* clickable words stay black (underlined by default), even after you've visited them */
+/* class_15_demo/public/style.css */
+a, a:visited {
+  color: black;
+}
+
+/* the paths not taken */
+.dim {
+  color: #c8c8c8;
+}
+/* the page starts to dim on "try" */
+body.grey {
+  background-color: #e0e0e0;
+}
+
+/* the dark paths: black page, white words */
+body.dark {
+  background-color: #080808;
+  color: white;
+}
+body.dark a, body.dark a:visited {
+  color: white;
+}
+body.dark .dim {
+  color: #444444;
+}
+
+/* "remember" packed tighter than the other shapes */
+.tight {
+  line-height: 1.1;
+}
+
+/* "try to forget" crossed out */
+.strike {
+  text-decoration: line-through;
+}
